@@ -1,0 +1,24 @@
+{
+  "upload_type": "dataset",
+  "title": "PRIME VOIDS PREDICTIONS: expected prime clusters of at least 18 among 24 numbers between 6.6·10^16 and 10^18, fixed on 7 December 2026",
+  "creators": [
+    {
+      "name": "Kulyk, Pavlo",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "description": "A computer search is looking for windows of 24 numbers of a fixed pattern, at least 18 of them prime, up to 10^18. This repository holds predictions of what it will find in quadrillions 67 to 1000 (from 6.6·10^16 to 10^18), fixed on 7 December 2026, before the search reached those numbers. They cover the number of such clusters, the first window with 19 primes, the split between the two kinds of window (\"pink\" and \"cyan\") and the way the primes divide over the three cells of a window. The counts come from the Hardy–Littlewood prime k-tuples conjecture. Two ideas from the project are tested as well: that the pink–cyan balance stays near zero, and that a tie is followed by a pair. The rules of the check and the program that applies them are included. The search program and the list of clusters found so far are not.",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "prime numbers",
+    "prime clusters",
+    "prime k-tuples",
+    "prime constellations",
+    "Hardy-Littlewood conjecture",
+    "computational number theory",
+    "preregistration",
+    "predictions"
+  ],
+  "language": "eng"
+}

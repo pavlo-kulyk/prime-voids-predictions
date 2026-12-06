@@ -1,0 +1,66 @@
+{
+ "written": "2026-12-07",
+ "quadrillions": [
+  67,
+  1000
+ ],
+ "clusters": {
+  "expected": 105.0,
+  "interval_90": [
+   88,
+   122
+  ]
+ },
+ "at_least_19": {
+  "expected": 3.09,
+  "probability_of_one_or_more": 0.954,
+  "even_chance_by_quadrillion": 186
+ },
+ "at_least_20": {
+  "expected": 0.068,
+  "probability_of_one_or_more": 0.066
+ },
+ "balance": {
+  "statistic": "highest minus lowest point of (pink - cyan) over the new clusters only, starting from 0",
+  "supported_if_chance_at_most": 0.05,
+  "limit_by_number_of_clusters": {
+   "60": 6,
+   "70": 6,
+   "80": 7,
+   "90": 7,
+   "100": 8,
+   "110": 8,
+   "120": 9,
+   "130": 9,
+   "140": 10,
+   "150": 10,
+   "160": 10
+  },
+  "median_by_number_of_clusters": {
+   "60": 11,
+   "70": 12,
+   "80": 13,
+   "90": 13,
+   "100": 14,
+   "110": 15,
+   "120": 16,
+   "130": 16,
+   "140": 17,
+   "150": 18,
+   "160": 18
+  }
+ },
+ "pair_after_tie": {
+  "rule_predicts": 1,
+  "chance_predicts": 0.039
+ },
+ "combinations_of_18": {
+  "5+6+7": 0.574,
+  "6+6+6": 0.175,
+  "4+7+7": 0.092,
+  "4+6+8": 0.078,
+  "5+5+8": 0.067,
+  "3+7+8": 0.014,
+  "2+8+8": 0.0
+ }
+}
