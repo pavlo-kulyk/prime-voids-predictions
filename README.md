@@ -34,6 +34,18 @@ Take a number x and the 24 numbers x + 2730·j + 546·i + d, with j = 0, 1, 2 (t
 
 Even if the theory is right, the cluster count misses its interval about one time in ten, and no window with 19 primes turns up about one time in twenty.
 
+## The outcome (quadrillions 67–1000, search finished on 7 December 2026)
+
+| What | Found | Verdict |
+|---|---|---|
+| Clusters (18 or more primes of 24) | 124 against 105 predicted | **missed**: 2 above the upper limit of 122 |
+| Windows with 19 or more | 2: one with 19 primes (quadrillion 235), one with 20 (quadrillion 512) | **came true** |
+| Pink and cyan | 58 and 66; a split this uneven or more has probability 53 % | **came true** |
+| The balance stays near zero | range 21; random colours give one this narrow 83 % of the time | **not supported** |
+| After a tie comes a pair | 0 of 5 | **failed** |
+
+If the theory is right, 124 or more clusters turn up 3.8 % of the time. As stated in advance (see above), one such miss does not refute it.
+
 ## What is in this repository
 
 | File | What it is |
@@ -43,6 +55,7 @@ Even if the theory is right, the cluster count misses its interval about one tim
 | `results/hl/hl_expected_by_quadrillion.csv` | 1,000 rows: the expected number of windows in each quadrillion. |
 | `scripts/predictions.py` | The check: compares search results with the predictions. |
 | `docs/results_2026-12-07_uk.md` | Interim outcome on 7 December 2026, with quadrillions 67–796 searched, in Ukrainian: 108 clusters, the first windows with 19 and with 20 primes, and a later forecast for 21 or more. |
+| `docs/results_final_2026-12-07_uk.md` | Final outcome, with quadrillions 67–1000 all searched, in Ukrainian. |
 | `.zenodo.json`, `CITATION.cff`, `LICENSE`, `LICENSE-CODE` | Citation metadata and licences. |
 
 The first four files will not be changed. Results will be added as new files. The CSV file is UTF-8 with BOM, comma-separated, with a header row.
@@ -98,3 +111,4 @@ Machine-readable metadata is in `CITATION.cff`.
 |---|---|---|---|
 | — | 7 December 2026 | — | Predictions published; no release yet. |
 | — | 7 December 2026 | — | Interim outcome added (quadrillions 67–796); the predictions are unchanged. |
+| — | 7 December 2026 | — | Final outcome added (quadrillions 67–1000); the predictions are unchanged. |
