@@ -42,6 +42,7 @@ Even if the theory is right, the cluster count misses its interval about one tim
 | `data/predictions_2026-12-07.json` | The same numbers for the program. |
 | `results/hl/hl_expected_by_quadrillion.csv` | 1,000 rows: the expected number of windows in each quadrillion. |
 | `scripts/predictions.py` | The check: compares search results with the predictions. |
+| `docs/results_2026-12-07_uk.md` | Interim outcome on 7 December 2026, with quadrillions 67–796 searched, in Ukrainian: 108 clusters, the first windows with 19 and with 20 primes, and a later forecast for 21 or more. |
 | `.zenodo.json`, `CITATION.cff`, `LICENSE`, `LICENSE-CODE` | Citation metadata and licences. |
 
 The first four files will not be changed. Results will be added as new files. The CSV file is UTF-8 with BOM, comma-separated, with a header row.
@@ -96,3 +97,4 @@ Machine-readable metadata is in `CITATION.cff`.
 | Version | Date | DOI | Changes |
 |---|---|---|---|
 | — | 7 December 2026 | — | Predictions published; no release yet. |
+| — | 7 December 2026 | — | Interim outcome added (quadrillions 67–796); the predictions are unchanged. |
